@@ -1,0 +1,21 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor e ambiente local
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporários e arquivos de trabalho
+.rendered/
+AGENTS.md
+*.tmp
+*.log
+~$*
+
+# Materiais locais de aulas e gravações, não fazem parte do portfólio
+Aulas ao vivo no Youtube e materiais/
+
