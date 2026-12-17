@@ -65,9 +65,9 @@ Materiais de aulas, gravações e transcrições não fazem parte do site. O arq
 
 ## Publicação no GitHub
 
-O projeto ainda precisa ser conectado a um repositório remoto. Recomenda-se começar com um repositório **privado** enquanto se revisa quais materiais podem ser publicados. O GitHub Pages pode ser ativado depois, se a intenção for disponibilizar o case como site público.
+Repositório público: [Lululy/case-meninas-de-ux-plano-alimentar](https://github.com/Lululy/case-meninas-de-ux-plano-alimentar). O GitHub Pages ainda não está ativado.
 
-Quando o repositório existir, cada atualização deve alterar os arquivos existentes e ser registrada no histórico do Git. Não envie cópias como `index-v2.html` ou `index-final.html`. O `index.html` permanece como página principal; o README documenta o projeto e não é uma cópia do case.
+O repositório contém o `index.html`, seus arquivos CSS e JavaScript e os documentos de apoio em `docs/`. Como ele é público, esses arquivos também estão visíveis. A publicação pelo Pages a partir da raiz do `main` serviria o site e os arquivos que estão nessa pasta.
 
-Antes de tornar o repositório público, revise os arquivos e confirme que não há informações pessoais, materiais de aula ou conteúdo que não deva ser divulgado. Não inclua senhas, tokens ou outras credenciais no repositório.
+Para atualizar o case, altere os arquivos existentes e registre as mudanças em commits descritivos no mesmo repositório. Não crie cópias como `index-v2.html` ou `index-final.html`: o `index.html` permanece como a única página principal. Materiais de aulas, gravações e transcrições ficam fora do repositório; não inclua senhas, tokens ou outros dados privados.
 
