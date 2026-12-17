@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f4">
+  <title>Case UX - Plano Alimentar</title>
+  <meta name="description" content="Pesquisa de UX sobre substituições de alimentos caros ou indisponíveis durante compras de supermercado.">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Navegação do case">
+      <div class="sidebar-top">
+        <div class="brand-mark" aria-hidden="true">UX</div>
+        <div class="brand-copy"><strong>Case de UX</strong><span>Jornada Meninas de UX</span></div>
+        <button class="icon-button" id="collapseBtn" type="button" aria-label="Recolher navegação" aria-expanded="true" title="Recolher navegação">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h9M4 18h16M17 9l3 3-3 3"/></svg>
+        </button>
+      </div>
+      <div class="sidebar-tools"><span class="sidebar-label">Etapas do case</span></div>
+      <nav aria-label="Etapas">
+        <ul class="nav-list">
+          <li><button class="nav-item" data-page="desk" aria-current="page" title="Desk research">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21zM4 5.5v13A2.5 2.5 0 0 1 6.5 16H20M8 7h8M8 10h7"/></svg></span><span class="nav-text">Desk research</span>
+          </button></li>
+          <li><button class="nav-item" data-page="quanti" title="Pesquisa quantitativa">
+            <span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h17M8 16v-4M13 16V8M18 16V5"/></svg></span><span class="nav-text">Pesquisa quantitativa</span>
+          </button></li>
+        </ul>
+      </nav>
+      <div class="sidebar-bottom">Navegue pelas etapas e registre evidências.</div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="project-title">Case UX - Plano Alimentar</div>
+        <div class="search-area">
+          <form class="page-search" id="pageSearchForm" role="search">
+            <input id="searchInput" type="search" placeholder="Pesquisar uma página" autocomplete="off" aria-label="Pesquisar uma página" aria-controls="searchResults">
+            <button id="searchBtn" type="submit" aria-label="Pesquisar" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg></button>
+          </form>
+          <div class="search-results" id="searchResults" role="region" aria-label="Resultados da busca" aria-live="polite"></div>
+        </div>
+      </header>
+
+      <main class="content">
+        <article class="page active" id="page-desk" data-title="Desk research">
+          <p class="eyebrow">Etapa 01 · Discovery</p>
+          <h1>Substituição de alimentos durante compras de supermercado</h1>
+          <p class="page-intro">Desk research sobre pessoas que seguem um plano alimentar e encontram um item caro demais ou indisponível no supermercado.</p>
+
+          <section class="section">
+            <h2>Contexto em dados</h2><p class="section-dek">Os dados mostram pressão de preço e orçamento, mas não descrevem decisões individuais de substituição.</p>
+            <div class="facts">
+              <div class="fact"><span class="value">+100%</span><p>No primeiro semestre de 2026, tomate subiu 103,84%, cenoura 103,10% e batata-inglesa 100,20% no IPCA-15.</p><small><a href="https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47304-previa-da-inflacao-foi-de-0-41-em-junho" target="_blank" rel="noopener">IPCA-15, IBGE [1]</a></small></div>
+              <div class="fact"><span class="value">R$ 1.113</span><p>Despesa média mensal das famílias brasileiras com alimentação na POF 2024–2025.</p><small><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasileiros-estao-gastando-mais-com-alimentacao-e-saude-aponta-ibge" target="_blank" rel="noopener">POF 2024–2025 [2]</a></small></div>
+              <div class="fact"><span class="value">44,8 milhões</span><p>Brasileiros sem condições financeiras de adquirir dieta saudável em 2025; eram 65,3 milhões em 2021.</p><small><a href="https://www.gov.br/mda/pt-br/noticias/2026/07/fao-brasil-segue-fora-do-mapa-da-fome-da-onu-e-amplia-acesso-a-alimentacao-saudavel" target="_blank" rel="noopener">SOFI 2026 [3]</a></small></div>
+            </div>
+            <p class="section-dek">Nas famílias com renda de até dois salários mínimos, alimentação correspondeu a 20,9% das despesas na POF 2024–2025. <a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasileiros-estao-gastando-mais-com-alimentacao-e-saude-aponta-ibge" target="_blank" rel="noopener">[2]</a></p>
+          </section>
+
+          <section class="section">
+            <h2>O que os dados indicam</h2><p class="section-dek">Há evidência de pressão econômica; permanece uma lacuna sobre o comportamento no momento da compra.</p>
+            <div class="card"><ul class="list"><li>Fontes nacionais sustentam a relevância de investigar custo e acesso.</li><li>As fontes consultadas não quantificam como pessoas com um plano alimentar substituem itens caros ou indisponíveis.</li><li>O Decreto nº 11.936/2024 orienta a composição da cesta básica; não é uma tabela clínica de equivalência entre alimentos. <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d11936.htm" target="_blank" rel="noopener">[5]</a></li></ul></div>
+          </section>
+
+          <section class="section">
+            <h2>Pergunta de pesquisa</h2><p class="section-dek">O estudo busca compreender a decisão real ao montar a lista ou diante da gôndola.</p>
+            <div class="callout question">Como pessoas que seguem um plano alimentar decidem substituir um item quando ele está caro demais ou em falta no supermercado?</div>
+          </section>
+
+          <section class="section">
+            <h2>Limites e cuidado de interpretação</h2><p class="section-dek">Os dados disponíveis não autorizam inferir comportamento individual nem recomendar equivalências nutricionais.</p>
+            <div class="card"><ul class="list"><li>O IPCA-15 mede variação de preços para a população e áreas cobertas pela pesquisa; não mede dietas prescritas nem estoque nas lojas. <a href="https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9262-indice-nacional-de-precos-ao-consumidor-amplo-15.html" target="_blank" rel="noopener">[7]</a></li><li>As hipóteses de improviso, abandono do plano e preferência por substitutos ainda não foram verificadas com participantes.</li><li>Este estudo não propõe equivalências nutricionais para dietas individuais.</li></ul></div>
+          </section>
+
+          <section class="section">
+            <h2>Próximos passos</h2><p class="section-dek">A pesquisa seguirá com dois formulários quantitativos, cada um direcionado a um público, e depois aprofundará os resultados com entrevistas qualitativas.</p>
+            <div class="card"><ol class="list"><li><strong>Formulário para pessoas que seguem um plano alimentar:</strong> investigar como lidam com um item caro ou indisponível no supermercado, o que fazem no lugar, quais critérios usam e se conseguem manter o plano.</li><li><strong>Formulário para nutricionistas:</strong> entender como orientam substituições quando alimentos do plano ficam caros ou indisponíveis, quais critérios profissionais consideram e como ajudam clientes a adaptar o plano sem abandoná-lo.</li><li><strong>No próximo chat:</strong> compartilhe o Markdown original e este HTML como contexto. Vamos definir objetivos, elegibilidade, período de lembrança, perguntas e respostas de cada formulário, análise, pré-teste e piloto.</li><li><strong>Desenho da quantitativa:</strong> perguntar sobre situações recentes e separar item caro de item em falta; medir o que a pessoa fez, critérios usados e fontes consultadas.</li><li><strong>Após os formulários:</strong> analisar padrões de cada público e selecionar experiências diversas para aprofundar em entrevistas qualitativas.</li></ol></div>
+          </section>
+
+          <section class="section">
+            <h2>Fontes</h2><p class="section-dek">Links para conferir os dados utilizados nesta síntese.</p>
+            <div class="sources">
+              <div class="source"><a href="https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/47304-previa-da-inflacao-foi-de-0-41-em-junho" target="_blank" rel="noopener">[1] IBGE — IPCA-15 de junho de 2026</a><p>Variações acumuladas no semestre para tomate, cenoura e batata-inglesa.</p></div>
+              <div class="source"><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/brasileiros-estao-gastando-mais-com-alimentacao-e-saude-aponta-ibge" target="_blank" rel="noopener">[2] Agência Brasil — POF 2024–2025</a><p>Despesas médias com alimentação e participação no orçamento por faixa de renda, segundo o IBGE.</p></div>
+              <div class="source"><a href="https://www.gov.br/mda/pt-br/noticias/2026/07/fao-brasil-segue-fora-do-mapa-da-fome-da-onu-e-amplia-acesso-a-alimentacao-saudavel" target="_blank" rel="noopener">[3] MDA — dados do SOFI 2026</a><p>Estimativa de acesso econômico a uma dieta saudável no Brasil.</p></div>
+              <div class="source"><a href="https://www.gov.br/secretariageral/pt-br/consea/acervo/relatorio-sofi-2026/relatorio-sofi-2026-o-estado-da-seguranca-alimentar-e-nutricional-no-mundo" target="_blank" rel="noopener">[4] Consea — relatório SOFI 2026</a></div>
+              <div class="source"><a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d11936.htm" target="_blank" rel="noopener">[5] Planalto — Decreto nº 11.936/2024</a><p>Dispõe sobre a composição da cesta básica de alimentos.</p></div>
+              <div class="source"><a href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf" target="_blank" rel="noopener">[6] Ministério da Saúde — Guia Alimentar para a População Brasileira</a></div>
+              <div class="source"><a href="https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9262-indice-nacional-de-precos-ao-consumidor-amplo-15.html" target="_blank" rel="noopener">[7] IBGE — metodologia e abrangência do IPCA-15</a></div>
+            </div>
+          </section>
+        </article>
+
+        <article class="page" id="page-quanti" data-title="Pesquisa quantitativa">
+          <p class="eyebrow">Etapa 02 · Pesquisa com participantes</p>
+          <h1>Pesquisa quantitativa</h1>
+          <p class="page-intro">Nesta etapa, vamos construir dois formulários no Google Forms para mapear como pessoas que seguem um plano alimentar e nutricionistas lidam com substituições por preço alto ou falta de produtos.</p>
+          <div class="empty-card"><h2>Esta etapa será construída a seguir</h2><p>O conteúdo desta página será preenchido com os objetivos, critérios de participação, perguntas e opções de resposta dos dois formulários, além do plano de análise e dos resultados.</p><span class="status">Planejamento ainda não iniciado</span></div>
+          <p class="section-dek">Atualização: os rascunhos dos formulários para pessoas que seguem um plano alimentar e para nutricionistas estão abaixo, para revisão do grupo.</p>
+          <div class="callout decision-note"><strong>Rascunhos para revisão do grupo.</strong> Os comentários de UX abaixo são notas de trabalho, não aparecem para quem responderia ao Google Forms. A idade mínima e as perguntas de perfil ainda precisam ser confirmadas.</div>
+
+          <section class="section">
+            <h2>1. Abertura</h2><p class="section-dek">Explique o objetivo, a participação voluntária e como as respostas serão usadas.</p>
+            <div class="card"><p>Olá! Somos estudantes do programa Jornada Pocket. Queremos entender como pessoas que seguem um plano alimentar decidem o que fazer quando um alimento está caro demais ou não está disponível durante as compras.</p><p>Não há resposta certa ou errada. Sua participação é voluntária e leva cerca de 3 minutos. O tempo será confirmado em um pré-teste.</p><p><strong>Privacidade:</strong> as respostas deste formulário não devem incluir seu nome, telefone ou e-mail. Se quiser participar de uma entrevista, você poderá acessar um formulário de contato separado no final.</p><div class="ux-comment"><strong>Comentário UX:</strong> não prometa anonimato se os dados de contato forem registrados junto às respostas. Explique a entrevista e a gravação antes de pedir consentimento para cada uma.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>2. Quem pode participar?</h2><p class="section-dek">Estas perguntas confirmam se a pessoa faz parte do público da pesquisa; quem não se encaixar encerra o formulário.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 1 · atual pergunta 1</span><h3>Qual sua idade?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Menos de 18 anos</li><li>18 a 24 anos</li><li>25 a 34 anos</li><li>35 a 44 anos</li><li>45 a 54 anos</li><li>55 anos ou mais</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> o grupo ainda precisa decidir se aceitará apenas pessoas com 18 anos ou mais. Se confirmar esse recorte, menores recebem uma mensagem respeitosa e encerram o formulário.</div></div>
+
+            <div class="survey-question"><span class="question-id">Pergunta 2 · atual pergunta 4</span><h3>Nos últimos 12 meses, você seguiu algum plano alimentar (orientações sobre o que comer e em quais refeições)?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Sim, com orientação de nutricionista</li><li>Sim, por conta própria</li><li>Não</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> se responder “Não”, encerrar. A explicação entre parênteses ajuda a esclarecer “plano alimentar” em linguagem cotidiana.</div></div>
+
+            <div class="survey-question"><span class="question-id">Pergunta 3 · nova pergunta de filtro</span><h3>Você participa das compras dos alimentos do seu plano alimentar?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Sim, eu faço essas compras</li><li>Sim, faço essas compras junto com outra pessoa</li><li>Não, outra pessoa faz essas compras por mim</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> se responder “Não”, encerrar. Participar junto com alguém mantém no estudo quem ajuda a decidir ou fazer as compras; o grupo pode confirmar se esse recorte é adequado.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>3. Uma situação recente</h2><p class="section-dek">Peça à pessoa que relate a situação mais recente, para identificar o motivo e o alimento envolvido.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 4 · atual pergunta 16</span><h3>Nos últimos 3 meses, enquanto seguia seu plano alimentar, aconteceu de um alimento estar caro demais para você ou não estar disponível na loja?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Sim, estava caro demais para mim</li><li>Sim, não estava disponível na loja</li><li>Sim, as duas coisas aconteceram ao mesmo tempo</li><li>Não aconteceu comigo</li><li>Não lembro</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> “caro demais” é definido pela própria pessoa; o formulário não determina um preço universal. Se responder “Não aconteceu” ou “Não lembro”, pular as perguntas sobre a situação e seguir para o contexto e encerramento.</div></div>
+
+            <div class="survey-question"><span class="question-id">Pergunta 5 · atual pergunta 17</span><h3>Que tipo de alimento era?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção, pensando no alimento da situação mais recente.</p><ul class="response-options"><li>Legume ou verdura</li><li>Fruta</li><li>Carne ou ovo</li><li>Leite ou outro laticínio</li><li>Grão ou cereal</li><li>Pão ou massa integral</li><li>Suplemento ou produto específico</li><li>Outro</li><li>Não lembro</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> a pergunta serve tanto para preço quanto para falta. Se a pessoa marcou que ambas ocorreram ao mesmo tempo, ela responde sobre o alimento dessa situação.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>4. O que a pessoa fez?</h2><p class="section-dek">Registre a primeira ação e, apenas se houve troca, como a pessoa escolheu a alternativa.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 6 · atual pergunta 18</span><h3>O que você fez primeiro nessa situação?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Troquei por outro alimento</li><li>Comprei uma quantidade menor</li><li>Não comprei o alimento</li><li>Fui a outra loja</li><li>Adiei a compra</li><li>Comprei o alimento mesmo ele estando caro</li><li>Não consegui decidir o que fazer</li><li>Outra coisa</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> “Não comprei o alimento” deixa explícita a opção que estava faltando. “Escolhi o que tinha na prateleira” foi retirado por se sobrepor a trocar por outro alimento; a decisão sobre a troca aparece na pergunta seguinte.</div></div>
+
+            <div class="survey-question"><span class="question-id">Pergunta 7 · atual pergunta 19</span><h3>Se você trocou o alimento, o que ajudou você a escolher o que colocar no lugar?</h3><p class="question-instruction"><strong>Tipo:</strong> pode marcar mais de uma opção.</p><ul class="response-options multi"><li>Escolhi sem consultar outra pessoa ou fonte</li><li>Consultei orientações de substituição do meu plano</li><li>Perguntei à nutricionista</li><li>Pesquisei na internet</li><li>Usei um aplicativo</li><li>Li informações na embalagem</li><li>Outra coisa</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> mostrar esta pergunta somente para quem marcou “Troquei por outro alimento”. As opções permitem registrar mais de uma ação; por isso, a instrução de múltipla escolha deve ficar visível.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>5. O que teria ajudado?</h2><p class="section-dek">Depois de relatar o que fez, a pessoa pode indicar o apoio que considera mais útil.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 8 · atual pergunta 20</span><h3>Naquela situação, o que mais teria ajudado você?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Ter uma orientação da nutricionista sobre alternativas para o meu plano</li><li>Saber o preço aproximado da compra antes de sair</li><li>Saber em qual loja encontraria os alimentos por um preço menor</li><li>Receber um aviso quando um alimento do plano estivesse caro</li><li>Montar uma lista de compras a partir do meu plano</li><li>Nada disso teria me ajudado</li><li>Outra coisa</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> esta pergunta explora preferências, não comprova que uma funcionalidade resolveria o problema. Ela vem depois do relato para reduzir influência sobre as respostas de comportamento.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>6. Contexto do plano e da lista</h2><p class="section-dek">Estas perguntas são secundárias; mantenha-as apenas se o grupo pretende usar as respostas na análise.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 9 · atual pergunta 5</span><h3>Por quanto tempo você seguiu o plano alimentar mais recente?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Menos de 1 mês</li><li>De 1 mês a menos de 3 meses</li><li>De 3 meses a menos de 6 meses</li><li>De 6 meses a 12 meses</li><li>Mais de 12 meses</li><li>Não lembro</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> manter somente se a duração for importante para interpretar familiaridade com substituições. As faixas foram ajustadas para não se sobrepor.</div></div>
+
+            <div class="survey-question"><span class="question-id">Pergunta 10 · atual pergunta 11</span><h3>Com que frequência você usa seu plano alimentar para montar a lista de compras?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Sempre</li><li>Quase sempre</li><li>Às vezes</li><li>Raramente</li><li>Nunca</li><li>Eu não faço uma lista de compras</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> mantida como contexto direto sobre a relação entre plano e lista. A pergunta atual 10, sobre hábitos gerais antes das compras, foi retirada por se aproximar deste tema e ser menos específica.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>7. Perfil opcional em avaliação</h2><p class="section-dek">O grupo ainda deve decidir se gênero e renda são necessários para responder à pergunta de pesquisa.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 11 · atual pergunta 2 · opcional</span><h3>Como você se identifica?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Homem</li><li>Mulher</li><li>Outra identidade (se quiser, escreva)</li><li>Prefiro não responder</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> Luciana vai confirmar com o grupo se gênero será usado na análise. Se a pergunta ficar, “Prefiro não responder” é mais claro que “Prefiro não me identificar”.</div></div>
+
+            <div class="survey-question"><span class="question-id">Pergunta 12 · atual pergunta 3 · opcional</span><h3>Qual é a sua renda mensal aproximada?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Menos de 1 salário mínimo</li><li>De 1 a menos de 4 salários mínimos</li><li>De 4 a menos de 7 salários mínimos</li><li>7 salários mínimos ou mais</li><li>Prefiro não responder</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> decisão pendente: esclarecer se a pergunta mede renda individual ou da família. Manter somente se esse dado for necessário para análise; renda é uma informação pessoal.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>8. Encerramento e convite para entrevista</h2><p class="section-dek">Deixe o comentário opcional e separe o contato das respostas da pesquisa.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 13 · comentário final</span><h3>Tem algum comentário sobre essa situação que você gostaria de acrescentar?</h3><p class="question-instruction"><strong>Tipo:</strong> resposta aberta, opcional.</p><div class="ux-comment"><strong>Comentário UX:</strong> campo opcional; não é obrigatório para concluir.</div></div>
+
+            <div class="survey-question"><span class="question-id">Convite para a etapa qualitativa</span><h3>Se quiser participar de uma conversa online sobre o tema, acesse o formulário separado de contato.</h3><p class="question-instruction">O link do formulário de contato será incluído quando ele estiver pronto.</p><div class="ux-comment"><strong>Comentário UX:</strong> Luciana prefere deixar o convite disponível sem obrigar ninguém a preencher contato. O formulário separado evita associar identidade às respostas.</div></div>
+
+            <div class="survey-question"><span class="question-id">Formulário separado de contato · opcional</span><h3>Você autoriza a equipe a usar o contato informado somente para convidar e agendar uma entrevista?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção. Se autorizar, informe como prefere ser chamada(o) e um WhatsApp ou e-mail.</p><ul class="response-options"><li>Sim, autorizo o uso do contato para convite e agendamento</li><li>Não autorizo</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> pedir a autorização antes do contato. O consentimento para gravação deve ser explicado e solicitado separadamente, antes da entrevista.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>Formulário 2 · Nutricionistas</h2><p class="section-dek">Investigue a frequência dos relatos e como profissionais orientam substituições por preço alto ou falta de um alimento.</p>
+            <div class="callout decision-note"><strong>Rascunho enxuto para revisão.</strong> As perguntas sobre um caso recente e sobre o que o paciente fez nesse caso foram retiradas, conforme solicitado. O formulário fica com sete perguntas principais; o convite para entrevista deve usar um formulário de contato separado.</div>
+
+            <h3>1. Abertura e participação</h3><p class="section-dek">Confirme se a pessoa pertence ao público da pesquisa.</p>
+            <div class="card"><p>Olá! Somos estudantes do programa Jornada Pocket. Queremos entender como nutricionistas orientam substituições quando um alimento do plano está caro ou não está disponível. A participação é voluntária e as respostas serão analisadas para este projeto. Não informe dados pessoais neste formulário.</p><div class="ux-comment"><strong>Comentário UX:</strong> se o formulário pedir contato para entrevista, use um formulário separado e não prometa anonimato para dados coletados juntos.</div></div>
+            <div class="survey-question"><span class="question-id">Pergunta 1 · filtro</span><h3>Atualmente, você atua como nutricionista e prescreve planos alimentares?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Sim</li><li>Não (encerrar o formulário)</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> configure o Google Forms para encerrar a pesquisa quando a pessoa responder “Não”.</div></div>
+
+            <h3>2. Experiência profissional</h3><p class="section-dek">Colete apenas um dado de perfil que pode ajudar a interpretar as respostas.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 2 · perfil</span><h3>Há quanto tempo você atua como nutricionista?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Há menos de 2 anos</li><li>De 2 a 5 anos</li><li>De 6 a 10 anos</li><li>Há mais de 10 anos</li><li>Prefiro não responder</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> mantenha esta pergunta somente se o grupo pretende comparar respostas por tempo de atuação.</div></div>
+
+            <h3>3. Relatos e pedidos de orientação</h3><p class="section-dek">Use um período de referência comum para facilitar a lembrança.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 3 · frequência de relatos</span><h3>Nos últimos 3 meses, com que frequência pacientes relataram dificuldade para comprar um alimento indicado no plano por causa do preço ou por não o encontrarem?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Frequentemente</li><li>Às vezes</li><li>Raramente</li><li>Nunca</li><li>Não sei ou não lembro</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> preço e falta ficam juntos para manter o formulário curto. Assim, as respostas não mostrarão qual das duas situações é mais frequente.</div></div>
+            <div class="survey-question"><span class="question-id">Pergunta 4 · frequência de contato</span><h3>Nos últimos 3 meses, com que frequência pacientes procuraram você para pedir orientação sobre substituir um alimento que estava caro ou não estava disponível?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Frequentemente</li><li>Às vezes</li><li>Raramente</li><li>Nunca</li><li>Não sei ou não lembro</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> esta pergunta mede pedidos de orientação; a anterior mede relatos de dificuldade. Se o pré-teste mostrar que parecem iguais, retire uma delas.</div></div>
+
+            <h3>4. Orientação de substituições</h3><p class="section-dek">Entenda se as substituições são previstas e quais elementos orientam a recomendação.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 5 · prática profissional</span><h3>Com que frequência você inclui opções de substituição nos planos alimentares que prescreve?</h3><p class="question-instruction"><strong>Tipo:</strong> escolha uma opção.</p><ul class="response-options"><li>Sempre ou quase sempre</li><li>Às vezes</li><li>Raramente</li><li>Nunca</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> use esta resposta para direcionar quem nunca inclui substituições para a pergunta 7, se o Google Forms permitir a lógica de seção.</div></div>
+            <div class="survey-question"><span class="question-id">Pergunta 6 · múltipla escolha</span><h3>Ao orientar a substituição de um alimento, quais fatores você considera? (Pode marcar mais de uma opção.)</h3><p class="question-instruction"><strong>Tipo:</strong> caixas de seleção.</p><ul class="response-options multi"><li>As necessidades nutricionais e o objetivo do plano</li><li>O preço que a pessoa consegue pagar</li><li>A disponibilidade do alimento</li><li>As preferências, restrições ou rotina da pessoa</li><li>As porções ou quantidades indicadas no plano</li><li>Outra (qual?)</li></ul><div class="ux-comment"><strong>Comentário UX:</strong> no Google Forms, configure “Outra” com campo de texto. A formulação pergunta por critérios concretos sem sugerir uma única resposta correta.</div></div>
+
+            <h3>5. Apoio e encerramento</h3><p class="section-dek">Abra espaço para necessidades que as opções fechadas não cobriram.</p>
+            <div class="survey-question"><span class="question-id">Pergunta 7 · resposta aberta opcional</span><h3>Que tipo de informação ou apoio poderia ajudar seus pacientes quando um alimento do plano está caro ou não está disponível?</h3><p class="question-instruction"><strong>Tipo:</strong> resposta aberta, opcional.</p><div class="ux-comment"><strong>Comentário UX:</strong> a pergunta não pressupõe que a pessoa paciente deva substituir o alimento sem orientação. O campo é opcional para reduzir esforço e evitar respostas forçadas.</div></div>
+            <div class="survey-question"><span class="question-id">Convite para entrevista · formulário separado</span><h3>Se quiser conversar sobre sua prática profissional, acesse o formulário separado de contato.</h3><p class="question-instruction">O link será incluído quando o formulário de contato estiver pronto.</p><div class="ux-comment"><strong>Comentário UX:</strong> pedir contato e autorização separadamente evita associar dados identificáveis às respostas principais.</div></div>
+          </section>
+
+          <section class="section">
+            <h2>Decisões pendentes e referências</h2><p class="section-dek">Fechem os pontos em aberto e testem a compreensão antes de divulgar o formulário.</p>
+            <div class="card"><ul class="list"><li>Confirmar com o grupo a idade mínima e se perguntas de gênero e renda serão necessárias.</li><li>Confirmar se participar das compras junto com outra pessoa atende ao recorte do público.</li><li>Pré-testar com pessoas do público se entendem “plano alimentar”, “caro demais” e “alimento disponível”, se encontram uma resposta adequada e se compreendem quando devem pular perguntas.</li><li>As recomendações de perguntas específicas, linguagem simples e alternativas equilibradas seguem as orientações da <a href="https://aapor.org/standards-and-ethics/best-practices/" target="_blank" rel="noopener">AAPOR</a> e do <a href="https://www.pewresearch.org/writing-survey-questions/" target="_blank" rel="noopener">Pew Research Center</a>.</li></ul></div>
+          </section>
+
+          <section class="section">
+            <h2>Próximos passos: pesquisa qualitativa</h2><p class="section-dek">Após analisar as respostas dos dois formulários, as entrevistas poderão explorar situações reais, critérios de escolha e pontos de dificuldade.</p>
+            <div class="card"><ul class="list"><li>Conte sobre a última vez em que um item do seu plano estava caro ou indisponível. O que você fez?</li><li>Onde a decisão acontece: ao planejar a compra ou diante da prateleira?</li><li>Que critério e fonte você usa para confiar que uma alternativa cabe no seu plano?</li><li>Quando não encontra uma alternativa, o que acontece com a compra e com o plano?</li></ul></div>
+          </section>
+        </article>
+      </main>
+    </div>
+  </div>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
+
