@@ -19,3 +19,19 @@ AGENTS.md
 # Materiais locais de aulas e gravações, não fazem parte do portfólio
 Aulas ao vivo no Youtube e materiais/
 
+# Dados brutos, documentos de trabalho e gravações: não publicar
+*.docx
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.m4a
+transcricoes-brutas/
+transcrições-brutas/
+entrevistas-brutas/
+testes-usabilidade-brutos/

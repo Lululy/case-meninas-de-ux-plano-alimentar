@@ -48,8 +48,7 @@ O conteúdo deve permanecer em português brasileiro, com linguagem objetiva, t�
 │   ├── icons/                 # Ícones
 │   └── images/                # Imagens
 ├── docs/
-│   ├── documentacao-discovery-ux-dieta.md  # Contexto original do discovery
-│   └── desk-research-substituicao-alimentar.docx
+│   └── documentacao-discovery-ux-dieta.md  # Contexto original do discovery
 └── README.md                  # Visão geral e instruções do projeto
 ```
 
@@ -61,13 +60,12 @@ Materiais de aulas, gravações e transcrições não fazem parte do site. O arq
 2. Edite a página interna correspondente no `index.html`; não crie outro HTML para a mesma etapa.
 3. Atualize o README quando mudar o escopo, a sequência ou o status das etapas.
 4. Confira os links, a navegação e a visualização local antes de publicar.
-5. Ao publicar uma alteração, atualize o arquivo existente no repositório e use uma mensagem de commit descritiva. Neste momento, as atualizações são feitas pelo conector GitHub do Codex; a pasta local ainda não está configurada como clone Git.
+5. Agrupe os arquivos relacionados a uma mesma mudança em um commit com mensagem clara e envie o commit ao repositório remoto.
 
 ## Publicação no GitHub
 
 Repositório público: [Lululy/case-meninas-de-ux-plano-alimentar](https://github.com/Lululy/case-meninas-de-ux-plano-alimentar). O GitHub Pages ainda não está ativado.
 
-O repositório contém o `index.html`, seus arquivos CSS e JavaScript e os documentos de apoio em `docs/`. Como ele é público, esses arquivos também estão visíveis. A publicação pelo Pages a partir da raiz do `main` serviria o site e os arquivos que estão nessa pasta.
+O repositório contém o `index.html`, seus arquivos CSS e JavaScript e a documentação de discovery revisada em `docs/`. Arquivos brutos de estudo, documentos de trabalho e gravações permanecem locais e são excluídos pelo `.gitignore`. Como o repositório é público, todo arquivo versionado pode ser visto por qualquer pessoa. A publicação pelo Pages a partir da raiz do `main` disponibiliza o site e os caminhos de arquivo dessa raiz.
 
-Para atualizar o case, altere os arquivos existentes e registre as mudanças em commits descritivos no mesmo repositório. Não crie cópias como `index-v2.html` ou `index-final.html`: o `index.html` permanece como a única página principal. Materiais de aulas, gravações e transcrições ficam fora do repositório; não inclua senhas, tokens ou outros dados privados.
-
+Para atualizar o case, trabalhe na cópia local conectada ao repositório, altere os arquivos existentes e registre cada mudança lógica em um commit. Um commit pode incluir vários arquivos relacionados; não é necessário criar um commit para cada arquivo. Não crie cópias como `index-v2.html` ou `index-final.html`: o `index.html` permanece como a única página principal. Materiais de aulas, gravações e transcrições ficam fora do repositório; não inclua senhas, tokens ou outros dados privados.
