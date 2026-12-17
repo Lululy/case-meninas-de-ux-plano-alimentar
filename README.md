@@ -61,7 +61,7 @@ Materiais de aulas, gravações e transcrições não fazem parte do site. O arq
 2. Edite a página interna correspondente no `index.html`; não crie outro HTML para a mesma etapa.
 3. Atualize o README quando mudar o escopo, a sequência ou o status das etapas.
 4. Confira os links, a navegação e a visualização local antes de publicar.
-5. Registre a mudança com um commit descritivo e envie-a ao repositório remoto existente.
+5. Ao publicar uma alteração, atualize o arquivo existente no repositório e use uma mensagem de commit descritiva. Neste momento, as atualizações são feitas pelo conector GitHub do Codex; a pasta local ainda não está configurada como clone Git.
 
 ## Publicação no GitHub
 
