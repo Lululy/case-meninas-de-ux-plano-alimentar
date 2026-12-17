@@ -64,8 +64,8 @@ Materiais de aulas, gravações e transcrições não fazem parte do site. O arq
 
 ## Publicação no GitHub
 
-Repositório público: [Lululy/case-meninas-de-ux-plano-alimentar](https://github.com/Lululy/case-meninas-de-ux-plano-alimentar). O GitHub Pages ainda não está ativado.
+Repositório público: [Lululy/case-meninas-de-ux-plano-alimentar](https://github.com/Lululy/case-meninas-de-ux-plano-alimentar). Site publicado: [Jornada Meninas de UX — Planejamento Alimentar](https://lululy.github.io/case-meninas-de-ux-plano-alimentar/).
 
-O repositório contém o `index.html`, seus arquivos CSS e JavaScript e a documentação de discovery revisada em `docs/`. Arquivos brutos de estudo, documentos de trabalho e gravações permanecem locais e são excluídos pelo `.gitignore`. Como o repositório é público, todo arquivo versionado pode ser visto por qualquer pessoa. A publicação pelo Pages a partir da raiz do `main` disponibiliza o site e os caminhos de arquivo dessa raiz.
+O GitHub Pages publica a raiz da branch `main`. O repositório contém o `index.html`, seus arquivos CSS e JavaScript e a documentação de discovery revisada em `docs/`. Arquivos brutos de estudo, documentos de trabalho e gravações permanecem locais e são excluídos pelo `.gitignore`. Como o repositório é público, todo arquivo versionado pode ser visto por qualquer pessoa.
 
 Para atualizar o case, trabalhe na cópia local conectada ao repositório, altere os arquivos existentes e registre cada mudança lógica em um commit. Um commit pode incluir vários arquivos relacionados; não é necessário criar um commit para cada arquivo. Não crie cópias como `index-v2.html` ou `index-final.html`: o `index.html` permanece como a única página principal. Materiais de aulas, gravações e transcrições ficam fora do repositório; não inclua senhas, tokens ou outros dados privados.
